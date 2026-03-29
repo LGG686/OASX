@@ -292,9 +292,9 @@ final Map<String, String> _cn_global_game = {
   'costume_main_type': '庭院皮肤',
   'costume_main_type_help': '宠物屋不可用：[暖池青苑]、[枫色秋庭]',
   'costume_realm_type': '结界皮肤',
-  'costume_realm_type_help': '测试阶段',
+  'costume_realm_type_help': '支持大部分皮肤',
   'costume_theme_type': '主题',
-  'costume_theme_type_help': '庭院最右下角的展开按钮',
+  'costume_theme_type_help': '庭院最右下角的展开按钮，支持任意主题',
   'costume_shikigami_type': '幕间',
   'costume_shikigami_type_help': '就是式神录',
   'costume_sign_type': '签到主题',
@@ -318,69 +318,64 @@ final Map<String, String> _cn_global_game = {
   'costume_main_13': '云景阆苑',
   // ---------------------------------------------------------------------
   'costume_realm_default': '妖扇结界',
-  'costume_realm_1': '鬼灵咒符',
-  'costume_realm_2': '狐梦之乡',
-  'costume_realm_3': '编心织忆',
-  'costume_realm_4': '花海繁生',
-  'costume_realm_5': '5555',
   // ---------------------------------------------------------------------
-  'costume_theme_default': '伊始之卷',
+  'costume_theme_default': '伊始之卷'，
   // ---------------------------------------------------------------------
-  'costume_shikigami_default': '静栖走廊',
-  'costume_shikigami_1': '妙音空境',
-  'costume_shikigami_2': '缘台樱垂',
-  'costume_shikigami_3': '启程之刻',
-  'costume_shikigami_4': '冥夜游火',
-  'costume_shikigami_5': '契光水境',
+  'costume_shikigami_default': '静栖走廊'，
+  'costume_shikigami_1': '妙音空境'，
+  'costume_shikigami_2': '缘台樱垂'，
+  'costume_shikigami_3': '启程之刻'，
+  'costume_shikigami_4': '冥夜游火'，
+  'costume_shikigami_5': '契光水境'，
   // ---------------------------------------------------------------------
-  'costume_sign_default': '默认',
+  'costume_sign_default': '默认'，
   // ---------------------------------------------------------------------
-  'costume_battle_default': '默认',
-  'costume_battle_1': '雅乐之邦',
-  'costume_battle_2': '蝶寻花踪',
-  'costume_battle_3': '凛霜寒雪',
-  'costume_battle_4': '春缕含青',
-  'costume_battle_5': '祥夜幽芳',
-  'costume_battle_6': '桂馥金秋',
-  'costume_battle_7': '笼梦之境',
-  'costume_battle_8': '藏金台阁',
-  'costume_battle_9': '莲华圣域',
+  'costume_battle_default': '默认'，
+  'costume_battle_1': '雅乐之邦'，
+  'costume_battle_2': '蝶寻花踪'，
+  'costume_battle_3': '凛霜寒雪'，
+  'costume_battle_4': '春缕含青'，
+  'costume_battle_5': '祥夜幽芳'，
+  'costume_battle_6': '桂馥金秋'，
+  'costume_battle_7': '笼梦之境'，
+  'costume_battle_8': '藏金台阁'，
+  'costume_battle_9': '莲华圣域'，
 };
 
 final Map<String, String> _cn_raid_config = {
-  'raid_config': '突破配置',
-  'next_ryoutoppa_time': '下一次寮突破时间',
-  'skip_difficult': '跳过难度较高的结界',
-  'skip_difficult_help': '失败后不再攻打该结界',
-  'ryou_access': '寮管理开启寮突破',
-  'ryou_access_help': '',
-  'random_delay': '随机延迟',
-  'random_delay_help': '正式进攻会设定 2s - 10s 的随机延迟，避免攻击间隔极其相近被检测为脚本。',
+  'raid_config': '突破配置'，
+  'next_ryoutoppa_time': '下一次寮突破时间'，
+  'skip_difficult': '跳过难度较高的结界'，
+  'skip_difficult_help': '失败后不再攻打该结界'，
+  'ryou_access': '寮管理开启寮突破'，
+  'ryou_access_help': ''，
+  'random_delay': '随机延迟'，
+  'random_delay_help': '正式进攻会设定 2s - 10s 的随机延迟，避免攻击间隔极其相近被检测为脚本。'，
 };
 
 final Map<String, String> _cn_invite_config = {
-  'invite_config': '通用邀请配置',
-  'invite_number': '邀请人数',
-  'invite_number_help': '作为队长时有效，可选1或者2，为1时只会邀请第一个队友,',
-  'friend_1': '第一个队友名字',
-  'friend_2': '第二个队友名字',
-  'friend_name_help': '输入队友的名字必须是全称，这一项是基于OCR来识别，如果名字过于离谱建议画200勾玉改一个正常点的名字',
-  'friend_2_name_help': '同上',
-  'find_mode': '寻找队友模式',
+  'invite_config': '通用邀请配置'，
+  'invite_number': '邀请人数'，
+  'invite_number_help': '作为队长时有效，可选1或者2，为1时只会邀请第一个队友,'，
+  'friend_1': '第一个队友名字'，
+  'friend_2': '第二个队友名字'，
+  'friend_name_help': '输入队友的名字必须是全称，这一项是基于OCR来识别，如果名字过于离谱建议画200勾玉改一个正常点的名字'，
+  'friend_2_name_help': '同上'，
+  'find_mode': '寻找队友模式'，
   'find_mode_help':
-      '默认会从上方列表自动寻找 \n"好友" -> "最近" -> "寮友" -> "跨区"，当然建议选择‘recent_friend’这样会快点',
-  'wait_time': '等待时间',
-  'wait_time_help': '保持默认一分钟就好，期间每隔20s邀请一次',
-  'default_invite': '战斗结束后勾选默认邀请',
-  'default_invite_help': '',
+      '默认会从上方列表自动寻找 \n"好友" -> "最近" -> "寮友" -> "跨区"，当然建议选择‘recent_friend’这样会快点'，
+  'wait_time': '等待时间'，
+  'wait_time_help': '保持默认一分钟就好，期间每隔20s邀请一次'，
+  'default_invite': '战斗结束后勾选默认邀请'，
+  'default_invite_help': ''，
 };
 
 final Map<String, String> _cn_general_battle_config = {
-  'general_battle_config': '通用战斗配置',
-  'lock_team_enable': '锁定阵容',
-  'lock_team_enable_help': '如果锁定阵容将无法启用预设队伍、加成功能',
-  'preset_enable': '启用切换预设队伍',
-  'preset_enable_help': '将会在第一次战斗的时候切换队伍预设',
+  'general_battle_config': '通用战斗配置'，
+  'lock_team_enable': '锁定阵容'，
+  'lock_team_enable_help': '如果锁定阵容将无法启用预设队伍、加成功能'，
+  'preset_enable': '启用切换预设队伍'，
+  'preset_enable_help': '将会在第一次战斗的时候切换队伍预设'，
   'preset_group': '第 X 个预设组',
   'preset_group_help': '可选[1~7]',
   'preset_team': '第 X 个预设队伍',
